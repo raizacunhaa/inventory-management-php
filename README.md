@@ -1,4 +1,4 @@
-# Inventory Management Dashboard
+# Inventory Management 
 
 Aplicación web desarrollada en PHP para la gestión y visualización de inventario de productos.
 
